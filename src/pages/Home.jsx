@@ -17,12 +17,16 @@ function Home() {
             </p>
 
             <div className="pt-2 flex space-x-4">
-              <button className="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-lg font-bold cursor-pointer">
+              <a
+              href="#projects"
+              className="bg-purple-600 hover:bg-purple-700 px-6 py-3 rounded-lg font-bold cursor-pointer">
                 View Work
-              </button>
-              <button className="bg-transparent border border-gray-600 hover:bg-gray-900 px-6 py-3 rounded-lg font-bold cursor-pointer">
+              </a>
+              <a
+              href="#contact"
+              className="bg-transparent border border-gray-600 hover:bg-gray-900 px-6 py-3 rounded-lg font-bold cursor-pointer">
                 Contact Me
-              </button>
+              </a>
             </div>
           </div>
 
